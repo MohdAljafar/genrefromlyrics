@@ -19,7 +19,7 @@ from sklearn.metrics import accuracy_score, classification_report
 
 app = Flask(__name__)
 
-model = joblib.load(r"D:\Simpthon\web\static\genre_classifier_model.pkl")
+model = joblib.load(r"static\genre_classifier_model.pkl")
 
 @app.errorhandler(404)
 def page_not_found(e):
